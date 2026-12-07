@@ -26,10 +26,7 @@
       line-height: 1.45;
       padding: 14px;
     }
-    .container {
-      max-width: 480px;
-      margin: 0 auto;
-    }
+    .container { max-width: 480px; margin: 0 auto; }
     .header {
       background: linear-gradient(135deg, #0a58ca, #0dcaf0);
       color: #fff;
@@ -38,22 +35,9 @@
       margin-bottom: 14px;
       box-shadow: 0 4px 14px rgba(11, 110, 253, 0.18);
     }
-    .header-top {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 8px;
-    }
-    .brand {
-      font-size: 1.25rem;
-      font-weight: 800;
-      letter-spacing: 0.3px;
-    }
-    .subbrand {
-      font-size: 0.85rem;
-      opacity: 0.92;
-      margin-top: 2px;
-    }
+    .header-top { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+    .brand { font-size: 1.25rem; font-weight: 800; letter-spacing: 0.3px; }
+    .subbrand { font-size: 0.85rem; opacity: 0.92; margin-top: 2px; }
     .lang-btn {
       background: rgba(255,255,255,0.2);
       border: 1px solid rgba(255,255,255,0.5);
@@ -83,11 +67,7 @@
       border-radius: 99px;
       margin-bottom: 8px;
     }
-    .machine-title {
-      font-size: 1.35rem;
-      font-weight: 800;
-      margin-bottom: 4px;
-    }
+    .machine-title { font-size: 1.35rem; font-weight: 800; margin-bottom: 4px; }
     .price-box {
       display: flex;
       justify-content: space-between;
@@ -109,14 +89,7 @@
       margin-top: 10px;
       color: #664d03;
     }
-    .section-title {
-      font-size: 1rem;
-      font-weight: 800;
-      margin-bottom: 10px;
-      display: flex;
-      align-items: center;
-      gap: 6px;
-    }
+    .section-title { font-size: 1rem; font-weight: 800; margin-bottom: 10px; }
     .bank-card {
       border: 1px solid var(--border);
       border-radius: 12px;
@@ -124,16 +97,8 @@
       margin-bottom: 10px;
       background: #fafcff;
     }
-    .bank-card.priority {
-      border-color: #9ec5fe;
-      background: #f2f7ff;
-    }
-    .bank-header {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      margin-bottom: 6px;
-    }
+    .bank-card.priority { border-color: #9ec5fe; background: #f2f7ff; }
+    .bank-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 6px; gap: 6px; }
     .bank-name { font-weight: 800; font-size: 0.98rem; }
     .tag-free {
       background: #d1e7dd;
@@ -145,12 +110,7 @@
     }
     .bank-detail { font-size: 0.84rem; color: var(--muted); margin-bottom: 3px; }
     .bank-detail strong { color: var(--text); }
-    .copy-row {
-      display: flex;
-      gap: 8px;
-      margin-top: 8px;
-      flex-wrap: wrap;
-    }
+    .copy-row { display: flex; gap: 8px; margin-top: 8px; flex-wrap: wrap; }
     .btn-copy {
       flex: 1;
       min-width: 130px;
@@ -163,7 +123,6 @@
       border-radius: 10px;
       cursor: pointer;
     }
-    .btn-copy:active { background: #e7f1ff; }
     .btn-wa {
       display: block;
       width: 100%;
@@ -175,33 +134,16 @@
       font-size: 1.02rem;
       padding: 14px;
       border-radius: 12px;
-      border: none;
-      cursor: pointer;
       box-shadow: 0 4px 12px rgba(25, 135, 84, 0.25);
     }
-    .btn-wa:active { background: var(--green-dark); }
-    .steps {
-      padding-left: 18px;
-      font-size: 0.88rem;
-      color: var(--muted);
-    }
-    .steps li { margin-bottom: 6px; }
-    .steps strong { color: var(--text); }
-
-    /* VIP Packs Grid */
     .pack-group-title {
       font-size: 0.85rem;
       font-weight: 800;
       text-transform: uppercase;
       color: var(--primary-dark);
       margin: 12px 0 8px;
-      letter-spacing: 0.4px;
     }
-    .packs-grid {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 8px;
-    }
+    .packs-grid { display: grid; grid-template-columns: 1fr; gap: 8px; }
     .pack-item {
       border: 2px solid var(--border);
       border-radius: 12px;
@@ -211,21 +153,15 @@
       justify-content: space-between;
       align-items: center;
       background: #fff;
+      text-decoration: none;
+      color: inherit;
     }
-    .pack-item.selected {
-      border-color: var(--primary);
-      background: #eef5ff;
-    }
+    .pack-item.selected { border-color: var(--primary); background: #eef5ff; }
     .pack-name { font-weight: 800; font-size: 0.95rem; }
     .pack-desc { font-size: 0.8rem; color: var(--muted); }
     .pack-price { font-weight: 900; font-size: 1.05rem; color: var(--primary-dark); }
     .input-group { margin-top: 12px; }
-    .input-group label {
-      display: block;
-      font-size: 0.85rem;
-      font-weight: 700;
-      margin-bottom: 5px;
-    }
+    .input-group label { display: block; font-size: 0.85rem; font-weight: 700; margin-bottom: 5px; }
     .input-group input {
       width: 100%;
       padding: 11px 12px;
@@ -235,26 +171,9 @@
       font-weight: 700;
       text-transform: uppercase;
     }
-    .nav-links {
-      display: flex;
-      gap: 8px;
-      justify-content: center;
-      margin-top: 10px;
-      flex-wrap: wrap;
-    }
-    .nav-links a {
-      font-size: 0.82rem;
-      color: var(--primary-dark);
-      text-decoration: underline;
-      font-weight: 600;
-    }
-    .footer {
-      text-align: center;
-      font-size: 0.78rem;
-      color: var(--muted);
-      margin-top: 14px;
-      padding-bottom: 20px;
-    }
+    .nav-links { display: flex; gap: 12px; justify-content: center; margin-top: 10px; flex-wrap: wrap; }
+    .nav-links a { font-size: 0.82rem; color: var(--primary-dark); text-decoration: underline; font-weight: 600; }
+    .footer { text-align: center; font-size: 0.78rem; color: var(--muted); margin-top: 14px; padding-bottom: 20px; }
     .toast {
       position: fixed;
       bottom: 20px;
@@ -276,7 +195,6 @@
 </head>
 <body>
   <div class="container">
-    <!-- HEADER -->
     <div class="header">
       <div class="header-top">
         <div>
@@ -287,14 +205,34 @@
       </div>
     </div>
 
-    <!-- DYNAMIC CONTENT -->
-    <div id="app-content"></div>
+    <div id="app-content">
+      <div class="card">
+        <div class="machine-title">Selecciona tu Máquina o Plan VIP</div>
+        <p style="font-size:0.86rem; color:var(--muted); margin-bottom:10px;">
+          Toca la máquina que vas a usar o entra a recargar tu Tarjeta VIP:
+        </p>
+        <div class="packs-grid">
+          <a href="?mode=vip" class="pack-item selected">
+            <div>
+              <div class="pack-name">🌟 Tarjeta VIP (6+2 / 10+4)</div>
+              <div class="pack-desc">Comprar o recargar saldo VIP</div>
+            </div>
+            <span class="pack-price">→</span>
+          </a>
+          <a href="?m=1" class="pack-item"><span class="pack-name">Lavadora #1 — RD$250</span><span class="pack-price">→</span></a>
+          <a href="?m=2" class="pack-item"><span class="pack-name">Lavadora #2 — RD$250</span><span class="pack-price">→</span></a>
+          <a href="?m=3" class="pack-item"><span class="pack-name">Lavadora #3 — RD$250</span><span class="pack-price">→</span></a>
+          <a href="?m=4" class="pack-item"><span class="pack-name">Lavadora #4 — RD$250</span><span class="pack-price">→</span></a>
+          <a href="?m=5" class="pack-item"><span class="pack-name">Lavadora #5 — RD$250</span><span class="pack-price">→</span></a>
+          <a href="?m=6" class="pack-item"><span class="pack-name">Secadora #6 — RD$150</span><span class="pack-price">→</span></a>
+          <a href="?m=7" class="pack-item"><span class="pack-name">Secadora #7 — RD$150</span><span class="pack-price">→</span></a>
+        </div>
+      </div>
+    </div>
 
-    <!-- BANK ACCOUNTS (COMMON TO ALL PAGES) -->
     <div class="card">
       <div class="section-title" id="txt-bank-title">1. Realiza tu transferencia</div>
 
-      <!-- BANRESERVAS -->
       <div class="bank-card priority">
         <div class="bank-header">
           <span class="bank-name">Banreservas (Preferido)</span>
@@ -304,11 +242,10 @@
         <div class="bank-detail"><span id="txt-acc-num">Cuenta:</span> <strong>9607169095</strong></div>
         <div class="bank-detail"><span id="txt-holder">Titular:</span> <strong>JEAN-MARC STEPHANE VAESKEN</strong></div>
         <div class="copy-row">
-          <button class="btn-copy" onclick="copyText('9607169095', 'Cuenta Banreservas')" id="btn-copy-br">Copiar cuenta Banreservas</button>
+          <button class="btn-copy" onclick="copyText('9607169095', 'Banreservas')" id="btn-copy-br">Copiar cuenta Banreservas</button>
         </div>
       </div>
 
-      <!-- BANCO SANTA CRUZ -->
       <div class="bank-card">
         <div class="bank-header">
           <span class="bank-name">Banco Santa Cruz (Empresa)</span>
@@ -320,32 +257,22 @@
           ⚡ <strong>Si transfieres desde otro banco</strong> (Popular, BHD, Qik, APAP...): elige siempre <strong>Pago al Instante (LBTR)</strong> para activar tu máquina de inmediato.
         </div>
         <div class="copy-row">
-          <button class="btn-copy" onclick="copyText('11081000006741', 'Cuenta Santa Cruz')" id="btn-copy-bsc">Copiar cuenta</button>
-          <button class="btn-copy" onclick="copyText('132590376', 'RNC Eco-Matic')" id="btn-copy-rnc">Copiar RNC</button>
+          <button class="btn-copy" onclick="copyText('11081000006741', 'Santa Cruz')" id="btn-copy-bsc">Copiar cuenta</button>
+          <button class="btn-copy" onclick="copyText('132590376', 'RNC')" id="btn-copy-rnc">Copiar RNC</button>
         </div>
       </div>
-
-      <!-- FUTUR EMPLACEMENT CARDNET (Activer quand RNC = ACTIVO) -->
-      <!--
-      <div class="bank-card">
-        <div class="bank-header"><span class="bank-name">Pagar con Tarjeta (Visa / Mastercard)</span></div>
-        <a id="cardnet-link" href="#" class="btn-wa" style="background:#0b6efd;">Pagar con Tarjeta (CardNet)</a>
-      </div>
-      -->
     </div>
 
-    <!-- WHATSAPP CTA -->
     <div class="card">
       <div class="section-title" id="txt-step2-title">2. Envía tu comprobante</div>
       <p style="font-size:0.86rem; color:var(--muted); margin-bottom:12px;" id="txt-step2-desc">
         Presiona el botón verde, adjunta la captura de tu transferencia y envíala para encender tu máquina al instante.
       </p>
-      <a id="wa-btn" href="#" class="btn-wa" target="_blank" rel="noopener">
+      <a id="wa-btn" href="https://wa.me/18493414525" class="btn-wa" target="_blank" rel="noopener">
         📲 Enviar comprobante por WhatsApp
       </a>
     </div>
 
-    <!-- FOOTER -->
     <div class="footer">
       <div id="txt-hours">Abierto todos los días: 6:00 a.m. – 9:00 p.m.</div>
       <div>WhatsApp Asistencia: <strong>849-341-4525</strong></div>
@@ -355,11 +282,11 @@
   <div class="toast" id="toast">Copiado</div>
 
   <script>
-    const WA_PHONE = "18493414525";
-    let lang = "es";
-    let selectedPackId = "lav_6_2";
+    var WA_PHONE = "18493414525";
+    var lang = "es";
+    var selectedPackId = "lav_6_2";
 
-    const MACHINES = {
+    var MACHINES = {
       "1": { type: "lav", num: 1, price: 250 },
       "2": { type: "lav", num: 2, price: 250 },
       "3": { type: "lav", num: 3, price: 250 },
@@ -369,19 +296,18 @@
       "7": { type: "sec", num: 7, price: 150 }
     };
 
-    const VIP_PACKS = [
+    var VIP_PACKS = [
       { id: "lav_6_2", group: "6+2", price: 1500, esName: "VIP Lavado 6+2", esDesc: "8 lavados 10 kg (jabón y suavizante gratis)", htName: "VIP Lave 6+2", htDesc: "8 lavaj 10 kg (savon ak adousisan gratis)" },
-      { id: "sec_6_2", group: "6+2", price: 900,  esName: "VIP Secado 6+2", esDesc: "8 ciclos de secado (20 min c/u)", htName: "VIP Seche 6+2", htDesc: "8 sik sechaj (20 min chak)" },
-      { id: "cmb_6_2", group: "6+2", price: 2400, esName: "Combo VIP 6+2",  esDesc: "8 lavados + 8 secados (1 tarjeta)", htName: "Combo VIP 6+2", htDesc: "8 lavaj + 8 sechaj (1 kat)" },
+      { id: "sec_6_2", group: "6+2", price: 900, esName: "VIP Secado 6+2", esDesc: "8 ciclos de secado (20 min c/u)", htName: "VIP Seche 6+2", htDesc: "8 sik sechaj (20 min chak)" },
+      { id: "cmb_6_2", group: "6+2", price: 2400, esName: "Combo VIP 6+2", esDesc: "8 lavados + 8 secados (1 tarjeta)", htName: "Combo VIP 6+2", htDesc: "8 lavaj + 8 sechaj (1 kat)" },
       { id: "lav_10_4", group: "10+4", price: 2500, esName: "Gros Conso Lavado 10+4", esDesc: "14 lavados 10 kg (jabón y suavizante gratis)", htName: "Gros Conso Lave 10+4", htDesc: "14 lavaj 10 kg (savon ak adousisan gratis)" },
       { id: "sec_10_4", group: "10+4", price: 1500, esName: "Gros Conso Secado 10+4", esDesc: "14 ciclos de secado (20 min c/u)", htName: "Gros Conso Seche 10+4", htDesc: "14 sik sechaj (20 min chak)" },
-      { id: "cmb_10_4", group: "10+4", price: 4000, esName: "Combo Gros Conso 10+4",  esDesc: "14 lavados + 14 secados (1 tarjeta)", htName: "Combo Gros Conso 10+4", htDesc: "14 lavaj + 14 sechaj (1 kat)" }
+      { id: "cmb_10_4", group: "10+4", price: 4000, esName: "Combo Gros Conso 10+4", esDesc: "14 lavados + 14 secados (1 tarjeta)", htName: "Combo Gros Conso 10+4", htDesc: "14 lavaj + 14 sechaj (1 kat)" }
     ];
 
-    const I18N = {
+    var I18N = {
       es: {
         langBtn: "Kreyòl 🇭🇹",
-        subtitle: "Plaza Marquesa 2 · Ciudad Juan Bosch",
         bankTitle: "1. Realiza tu transferencia",
         instantTag: "Al instante · RD$0 comisión",
         typeAcc: "Tipo:",
@@ -395,12 +321,10 @@
         step2Desc: "Presiona el botón verde, adjunta la captura de tu transferencia y envíala para encender tu máquina al instante.",
         waBtn: "📲 Enviar comprobante por WhatsApp",
         hours: "Abierto todos los días: 6:00 a.m. – 9:00 p.m.",
-        copied: "¡Copiado al portapapeles!",
+        copied: "¡Copiado!",
         lavBadge: "LAVADORA 10 KG · JABÓN Y SUAVIZANTE INCLUIDOS",
-        lavTitle: (n) => `Lavadora #${n}`,
         lavPrep: "Antes de pagar: <strong>1)</strong> Carga tu ropa, <strong>2)</strong> Cierra bien la puerta (espera 5 seg.) y <strong>3)</strong> Elige la temperatura en la máquina.",
         secBadge: "SECADORA · CICLO DE 20 MINUTOS",
-        secTitle: (n) => `Secadora #${n}`,
         secPrep: "⚠️ <strong>Importante:</strong> Deja la mitad del tambor libre para que circule el aire y no uses temperatura alta en ropa sintética.",
         totalLabel: "Monto a transferir:",
         vipBadge: "TARJETA VIP UNIVERSAL · RECARGA",
@@ -412,11 +336,11 @@
         vipNumPlaceholder: "Ej: VIP-001 (dejar vacío si es tarjeta nueva)",
         vipReminder: "💡 Una vez recargada, cuando vengas a lavar solo escribe por WhatsApp tu <strong>N.º VIP</strong> y el <strong>número de máquina</strong> para encenderla.",
         homeTitle: "Selecciona tu Máquina o Plan VIP",
-        homeSub: "Toca la máquina que vas a usar o entra a recargar tu Tarjeta VIP:"
+        homeSub: "Toca la máquina que vas a usar o entra a recargar tu Tarjeta VIP:",
+        backHome: "← Ver todas las máquinas"
       },
       ht: {
         langBtn: "Español 🇩🇴",
-        subtitle: "Plaza Marquesa 2 · Ciudad Juan Bosch",
         bankTitle: "1. Fè transfè bankè ou a",
         instantTag: "Touswit · RD$0 frè",
         typeAcc: "Kalite kont:",
@@ -432,10 +356,8 @@
         hours: "Louvri chak jou: 6:00 a.m. – 9:00 p.m.",
         copied: "Kopye!",
         lavBadge: "MACHIN LAVE 10 KG · SAVON AK ADOUSISAN GRATIS",
-        lavTitle: (n) => `Machin Lave #${n}`,
         lavPrep: "Anvan ou peye: <strong>1)</strong> Mete rad ou, <strong>2)</strong> Fèmen pòt la byen (tann 5 segonn) epi <strong>3)</strong> Chwazi tanperati a sou machin nan.",
         secBadge: "SECHWA · SIK 20 MINIT",
-        secTitle: (n) => `Sechwa #${n}`,
         secPrep: "⚠️ <strong>Enpòtan:</strong> Kite mwatye tanbou a lib pou lè a sikile epi pa mete gwo chalè sou rad sentetik.",
         totalLabel: "Montan pou transfere:",
         vipBadge: "KAT VIP INIVÈSÈL · RECHAJE",
@@ -447,43 +369,62 @@
         vipNumPlaceholder: "Egz: VIP-001 (kite l vid si se yon kat nèf)",
         vipReminder: "💡 Lè kat la rechaje, chak fwa w vin lave jis voye <strong>N.º VIP</strong> ou ak <strong>nimewo machin nan</strong> sou WhatsApp pou nou limen l.",
         homeTitle: "Chwazi Machin ou oswa Plan VIP",
-        homeSub: "Peze machin ou pral itilize a oswa antre pou rechaje Kat VIP ou:"
+        homeSub: "Peze machin ou pral itilize a oswa antre pou rechaje Kat VIP ou:",
+        backHome: "← Wè tout machin yo"
       }
     };
 
-    const params = new URLSearchParams(window.location.search);
-    const machineParam = params.get("m");
-    const modeParam = params.get("mode");
-    const vipQuery = params.get("vip");
-
-    if (vipQuery) {
-      localStorage.setItem("ecomatic_vip_num", vipQuery.toUpperCase());
+    function safeGet(k) {
+      try { return localStorage.getItem(k) || ""; } catch (e) { return ""; }
     }
+    function safeSet(k, v) {
+      try { localStorage.setItem(k, v); } catch (e) {}
+    }
+    function setText(id, val) {
+      var el = document.getElementById(id);
+      if (el) el.textContent = val;
+    }
+    function setHtml(id, val) {
+      var el = document.getElementById(id);
+      if (el) el.innerHTML = val;
+    }
+
+    var params = new URLSearchParams(window.location.search);
+    var machineParam = params.get("m");
+    var modeParam = params.get("mode");
+    var vipQuery = params.get("vip");
+    if (vipQuery) safeSet("ecomatic_vip_num", vipQuery.toUpperCase());
 
     function toggleLang() {
       lang = lang === "es" ? "ht" : "es";
       render();
     }
 
-    function copyText(text, label) {
-      navigator.clipboard.writeText(text).then(() => {
-        showToast(`${I18N[lang].copied} (${label})`);
-      }).catch(() => {
-        const el = document.createElement("textarea");
-        el.value = text;
-        document.body.appendChild(el);
-        el.select();
-        document.execCommand("copy");
-        document.body.removeChild(el);
-        showToast(`${I18N[lang].copied} (${label})`);
-      });
-    }
-
     function showToast(msg) {
-      const t = document.getElementById("toast");
+      var t = document.getElementById("toast");
+      if (!t) return;
       t.textContent = msg;
       t.classList.add("show");
-      setTimeout(() => t.classList.remove("show"), 2200);
+      setTimeout(function() { t.classList.remove("show"); }, 2200);
+    }
+
+    function copyText(text, label) {
+      var done = function() { showToast(I18N[lang].copied + " (" + label + ")"); };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(done).catch(function() { fallbackCopy(text, done); });
+      } else {
+        fallbackCopy(text, done);
+      }
+    }
+
+    function fallbackCopy(text, cb) {
+      var el = document.createElement("textarea");
+      el.value = text;
+      document.body.appendChild(el);
+      el.select();
+      document.execCommand("copy");
+      document.body.removeChild(el);
+      cb();
     }
 
     function selectPack(id) {
@@ -492,44 +433,135 @@
     }
 
     function saveVipInput(val) {
-      localStorage.setItem("ecomatic_vip_num", val.trim().toUpperCase());
+      safeSet("ecomatic_vip_num", val.trim().toUpperCase());
       updateWaLink();
     }
 
     function updateWaLink() {
-      const waBtn = document.getElementById("wa-btn");
-      let message = "";
-
+      var waBtn = document.getElementById("wa-btn");
+      if (!waBtn) return;
+      var message = "Hola Eco-Matic, adjunto mi comprobante de transferencia:";
       if (machineParam && MACHINES[machineParam]) {
-        const m = MACHINES[machineParam];
-        const mLabel = m.type === "lav" ? `Lavadora #${m.num}` : `Secadora #${m.num}`;
-        message = `Hola Eco-Matic, transferí RD$${m.price} para ${mLabel}. Adjunto mi comprobante:`;
+        var m = MACHINES[machineParam];
+        var mLabel = (m.type === "lav" ? "Lavadora #" : "Secadora #") + m.num;
+        message = "Hola Eco-Matic, transferí RD$" + m.price + " para " + mLabel + ". Adjunto mi comprobante:";
       } else if (modeParam === "vip") {
-        const pack = VIP_PACKS.find(p => p.id === selectedPackId) || VIP_PACKS[0];
-        const savedVip = (localStorage.getItem("ecomatic_vip_num") || "").trim();
-        const vipText = savedVip ? `Tarjeta ${savedVip}` : "Nueva Tarjeta VIP";
-        message = `Hola Eco-Matic, transferí RD$${pack.price} para recarga ${pack.esName} (${vipText}). Adjunto mi comprobante:`;
-      } else {
-        message = `Hola Eco-Matic, adjunto mi comprobante de transferencia:`;
+        var pack = VIP_PACKS[0];
+        for (var i = 0; i < VIP_PACKS.length; i++) {
+          if (VIP_PACKS[i].id === selectedPackId) pack = VIP_PACKS[i];
+        }
+        var savedVip = safeGet("ecomatic_vip_num").trim();
+        var vipText = savedVip ? "Tarjeta " + savedVip : "Nueva Tarjeta VIP";
+        message = "Hola Eco-Matic, transferí RD$" + pack.price + " para recarga " + pack.esName + " (" + vipText + "). Adjunto mi comprobante:";
       }
-
-      waBtn.href = `https://wa.me/${WA_PHONE}?text=${encodeURIComponent(message)}`;
+      waBtn.href = "https://wa.me/" + WA_PHONE + "?text=" + encodeURIComponent(message);
     }
 
     function render() {
-      const t = I18N[lang];
-      document.getElementById("btn-lang").textContent = t.langBtn;
-      document.getElementById("txt-subtitle").textContent = t.subtitle;
-      document.getElementById("txt-bank-title").textContent = t.bankTitle;
-      document.getElementById("txt-instant-tag").textContent = t.instantTag;
-      document.getElementById("txt-type-acc").textContent = t.typeAcc;
-      document.getElementById("txt-acc-num").textContent = t.accNum;
-      document.getElementById("txt-holder").textContent = t.holder;
-      document.getElementById("btn-copy-br").textContent = t.copyBr;
-      document.getElementById("txt-holder-2").textContent = t.holder;
-      document.getElementById("txt-acc-num-2").textContent = t.accNum;
-      document.getElementById("btn-copy-bsc").textContent = t.copyBsc;
-      document.getElementById("btn-copy-rnc").textContent = t.copyRnc;
-      document.getElementById("txt-lbtr-warn").innerHTML = t.lbtrWarn;
-      document.getElementById("txt-step2-title").textContent = t.step2Title;
-     
+      var t = I18N[lang];
+      setText("btn-lang", t.langBtn);
+      setText("txt-bank-title", t.bankTitle);
+      setText("txt-instant-tag", t.instantTag);
+      setText("txt-type-acc", t.typeAcc);
+      setText("txt-acc-num", t.accNum);
+      setText("txt-holder", t.holder);
+      setText("btn-copy-br", t.copyBr);
+      setText("txt-holder-2", t.holder);
+      setText("txt-acc-num-2", t.accNum);
+      setText("btn-copy-bsc", t.copyBsc);
+      setText("btn-copy-rnc", t.copyRnc);
+      setHtml("txt-lbtr-warn", t.lbtrWarn);
+      setText("txt-step2-title", t.step2Title);
+      setText("txt-step2-desc", t.step2Desc);
+      setText("wa-btn", t.waBtn);
+      setText("txt-hours", t.hours);
+
+      var container = document.getElementById("app-content");
+      if (!container) return;
+
+      if (machineParam && MACHINES[machineParam]) {
+        var m = MACHINES[machineParam];
+        var isLav = m.type === "lav";
+        var title = isLav
+          ? (lang === "es" ? "Lavadora #" : "Machin Lave #") + m.num
+          : (lang === "es" ? "Secadora #" : "Sechwa #") + m.num;
+        container.innerHTML =
+          '<div class="card">' +
+            '<span class="badge">' + (isLav ? t.lavBadge : t.secBadge) + '</span>' +
+            '<div class="machine-title">' + title + '</div>' +
+            '<div class="price-box">' +
+              '<span class="price-label">' + t.totalLabel + '</span>' +
+              '<span class="price-value">RD$' + m.price + '</span>' +
+            '</div>' +
+            '<div class="alert-box">' + (isLav ? t.lavPrep : t.secPrep) + '</div>' +
+            '<div class="nav-links">' +
+              '<a href="./">' + t.backHome + '</a>' +
+              '<a href="?mode=vip">🌟 Tarjeta VIP</a>' +
+            '</div>' +
+          '</div>';
+      } else if (modeParam === "vip") {
+        var savedVip = safeGet("ecomatic_vip_num");
+        var html62 = "";
+        var html104 = "";
+        for (var i = 0; i < VIP_PACKS.length; i++) {
+          var p = VIP_PACKS[i];
+          var cls = p.id === selectedPackId ? "pack-item selected" : "pack-item";
+          var itemHtml =
+            '<div class="' + cls + '" onclick="selectPack(\'' + p.id + '\')">' +
+              '<div>' +
+                '<div class="pack-name">' + (lang === "es" ? p.esName : p.htName) + '</div>' +
+                '<div class="pack-desc">' + (lang === "es" ? p.esDesc : p.htDesc) + '</div>' +
+              '</div>' +
+              '<div class="pack-price">RD$' + p.price.toLocaleString("en-US") + '</div>' +
+            '</div>';
+          if (p.group === "6+2") html62 += itemHtml; else html104 += itemHtml;
+        }
+        container.innerHTML =
+          '<div class="card">' +
+            '<span class="badge">' + t.vipBadge + '</span>' +
+            '<div class="machine-title">' + t.vipTitle + '</div>' +
+            '<p style="font-size:0.86rem; color:var(--muted);">' + t.vipSub + '</p>' +
+            '<div class="pack-group-title">' + t.group62 + '</div>' +
+            '<div class="packs-grid">' + html62 + '</div>' +
+            '<div class="pack-group-title">' + t.group104 + '</div>' +
+            '<div class="packs-grid">' + html104 + '</div>' +
+            '<div class="input-group">' +
+              '<label for="vip-input">' + t.vipNumLabel + '</label>' +
+              '<input id="vip-input" type="text" value="' + savedVip + '" placeholder="' + t.vipNumPlaceholder + '" oninput="saveVipInput(this.value)" />' +
+            '</div>' +
+            '<div class="alert-box">' + t.vipReminder + '</div>' +
+            '<div class="nav-links"><a href="./">' + t.backHome + '</a></div>' +
+          '</div>';
+      } else {
+        var btns = "";
+        var keys = ["1","2","3","4","5","6","7"];
+        for (var k = 0; k < keys.length; k++) {
+          var mc = MACHINES[keys[k]];
+          var lbl = (mc.type === "lav"
+            ? (lang === "es" ? "Lavadora #" : "Machin Lave #")
+            : (lang === "es" ? "Secadora #" : "Sechwa #")) + mc.num + " — RD$" + mc.price;
+          btns += '<a href="?m=' + mc.num + '" class="pack-item"><span class="pack-name">' + lbl + '</span><span class="pack-price">→</span></a>';
+        }
+        container.innerHTML =
+          '<div class="card">' +
+            '<div class="machine-title">' + t.homeTitle + '</div>' +
+            '<p style="font-size:0.86rem; color:var(--muted); margin-bottom:10px;">' + t.homeSub + '</p>' +
+            '<div class="packs-grid">' +
+              '<a href="?mode=vip" class="pack-item selected">' +
+                '<div>' +
+                  '<div class="pack-name">🌟 Tarjeta VIP (6+2 / 10+4)</div>' +
+                  '<div class="pack-desc">' + (lang === "es" ? "Comprar o recargar saldo VIP" : "Achte oswa rechaje kat VIP") + '</div>' +
+                '</div>' +
+                '<span class="pack-price">→</span>' +
+              '</a>' +
+              btns +
+            '</div>' +
+          '</div>';
+      }
+      updateWaLink();
+    }
+
+    render();
+  </script>
+</body>
+</html>
