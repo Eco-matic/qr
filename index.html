@@ -467,4 +467,101 @@
       setText("txt-holder", t.holder);
       setText("btn-copy-br", t.copyBr);
       setText("txt-holder-2", t.holder);
-      setTe
+      setText("txt-acc-num-2", t.accNum);
+      setText("btn-copy-bsc", t.copyBsc);
+      setText("btn-copy-rnc", t.copyRnc);
+      setHtml("txt-lbtr-warn", t.lbtrWarn);
+      setText("txt-step2-title", t.step2Title);
+      setText("txt-step2-desc", t.step2Desc);
+      setText("wa-btn", t.waBtn);
+      setText("txt-hours", t.hours);
+
+      var container = document.getElementById("app-content");
+      if (!container) return;
+
+      if (machineParam && MACHINES[machineParam]) {
+        var m = MACHINES[machineParam];
+        var isLav = m.type === "lav";
+        var title = isLav
+          ? (lang === "es" ? "Lavadora #" : "Machin Lave #") + m.num
+          : (lang === "es" ? "Secadora #" : "Sechwa #") + m.num;
+        container.innerHTML =
+          '<div class="card">' +
+            '<span class="badge">' + (isLav ? t.lavBadge : t.secBadge) + '</span>' +
+            '<div class="machine-title">' + title + '</div>' +
+            '<div class="price-box">' +
+              '<span class="price-label">' + t.totalLabel + '</span>' +
+              '<span class="price-value">RD$' + m.price + '</span>' +
+            '</div>' +
+            '<div class="alert-box">' + (isLav ? t.lavPrep : t.secPrep) + '</div>' +
+            '<div class="nav-links">' +
+              '<a href="./">' + t.backHome + '</a>' +
+              '<a href="?mode=vip">🌟 Tarjeta VIP</a>' +
+            '</div>' +
+          '</div>';
+      } else if (modeParam === "vip") {
+        var savedVip = safeGet("ecomatic_vip_num");
+        var html62 = "";
+        var html104 = "";
+        for (var i = 0; i < VIP_PACKS.length; i++) {
+          var p = VIP_PACKS[i];
+          var cls = p.id === selectedPackId ? "pack-item selected" : "pack-item";
+          var itemHtml =
+            '<div class="' + cls + '" onclick="selectPack(\'' + p.id + '\')">' +
+              '<div>' +
+                '<div class="pack-name">' + (lang === "es" ? p.esName : p.htName) + '</div>' +
+                '<div class="pack-desc">' + (lang === "es" ? p.esDesc : p.htDesc) + '</div>' +
+              '</div>' +
+              '<div class="pack-price">RD$' + p.price.toLocaleString("en-US") + '</div>' +
+            '</div>';
+          if (p.group === "6+2") html62 += itemHtml; else html104 += itemHtml;
+        }
+        container.innerHTML =
+          '<div class="card">' +
+            '<span class="badge">' + t.vipBadge + '</span>' +
+            '<div class="machine-title">' + t.vipTitle + '</div>' +
+            '<p style="font-size:0.86rem; color:var(--muted);">' + t.vipSub + '</p>' +
+            '<div class="pack-group-title">' + t.group62 + '</div>' +
+            '<div class="packs-grid">' + html62 + '</div>' +
+            '<div class="pack-group-title">' + t.group104 + '</div>' +
+            '<div class="packs-grid">' + html104 + '</div>' +
+            '<div class="input-group">' +
+              '<label for="vip-input">' + t.vipNumLabel + '</label>' +
+              '<input id="vip-input" type="text" value="' + savedVip + '" placeholder="' + t.vipNumPlaceholder + '" oninput="saveVipInput(this.value)" />' +
+            '</div>' +
+            '<div class="alert-box">' + t.vipReminder + '</div>' +
+            '<div class="nav-links"><a href="./">' + t.backHome + '</a></div>' +
+          '</div>';
+      } else {
+        var btns = "";
+        var keys = ["1","2","3","4","5","6","7"];
+        for (var k = 0; k < keys.length; k++) {
+          var mc = MACHINES[keys[k]];
+          var lbl = (mc.type === "lav"
+            ? (lang === "es" ? "Lavadora #" : "Machin Lave #")
+            : (lang === "es" ? "Secadora #" : "Sechwa #")) + mc.num + " — RD$" + mc.price;
+          btns += '<a href="?m=' + mc.num + '" class="pack-item"><span class="pack-name">' + lbl + '</span><span class="pack-price">→</span></a>';
+        }
+        container.innerHTML =
+          '<div class="card">' +
+            '<div class="machine-title">' + t.homeTitle + '</div>' +
+            '<p style="font-size:0.86rem; color:var(--muted); margin-bottom:10px;">' + t.homeSub + '</p>' +
+            '<div class="packs-grid">' +
+              '<a href="?mode=vip" class="pack-item selected">' +
+                '<div>' +
+                  '<div class="pack-name">🌟 Tarjeta VIP (6+2 / 10+4)</div>' +
+                  '<div class="pack-desc">' + (lang === "es" ? "Comprar o recargar saldo VIP" : "Achte oswa rechaje kat VIP") + '</div>' +
+                '</div>' +
+                '<span class="pack-price">→</span>' +
+              '</a>' +
+              btns +
+            '</div>' +
+          '</div>';
+      }
+      updateWaLink();
+    }
+
+    render();
+  </script>
+</body>
+</html>
